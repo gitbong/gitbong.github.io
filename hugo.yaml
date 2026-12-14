@@ -1,0 +1,60 @@
+baseURL: https://gitbong.github.io/
+locale: en-us
+title: My Blog
+theme: PaperMod
+
+enableRobotsTXT: true
+buildDrafts: false
+buildFuture: false
+buildExpired: false
+
+pagination:
+  pagerSize: 10
+
+minify:
+  disableXML: true
+  minifyOutput: true
+
+outputs:
+  home:
+    - HTML
+    - RSS
+    - JSON # needed for search
+
+params:
+  env: production
+  title: My Blog
+  description: "My personal blog"
+  defaultTheme: auto
+  ShowReadingTime: true
+  ShowShareButtons: false
+  ShowPostNavLinks: true
+  ShowBreadCrumbs: true
+  ShowCodeCopyButtons: true
+  ShowToc: true
+  showtoc: true
+  homeInfoParams:
+    Title: "Hi there 👋"
+    Content: Welcome to my blog.
+  socialIcons:
+    - name: github
+      url: "https://github.com/"
+
+menu:
+  main:
+    - identifier: archives
+      name: Archives
+      url: /archives/
+      weight: 10
+    - identifier: search
+      name: Search
+      url: /search/
+      weight: 20
+    - identifier: tags
+      name: Tags
+      url: /tags/
+      weight: 30
+
+markup:
+  highlight:
+    noClasses: false
