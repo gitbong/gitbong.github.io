@@ -32,6 +32,12 @@ params:
   ShowBreadCrumbs: true
   ShowCodeCopyButtons: true
   ShowToc: true
+  comments: true
+  giscus:
+    repo: gitbong/gitbong.github.io
+    repoID: R_kgDOWTpzuQ
+    category: Announcements
+    categoryID: DIC_kwDOWTpzuc4DNfUj
   showtoc: true
   homeInfoParams:
     Title: "Hi there 👋"
