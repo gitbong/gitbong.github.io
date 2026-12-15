@@ -16,8 +16,6 @@ A production-grade pipeline is less about the steps and more about the guarantee
 
 This post is the bar I use. It covers five principles, then what each part of the pipeline needs to do to meet them.
 
-![Production-Grade CI Pipeline](REFB768002.jpg)
-
 ---
 
 ## Five principles
